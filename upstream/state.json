@@ -8,57 +8,57 @@
     "agent-skills-orange-book": {
       "classification": "unchanged",
       "findings": [],
-      "head_commit": "0469422e4a69ccf87b54d074b6f49c63cf96c388"
+      "head_commit": "a6c14558d0720c2a5a226098cc95b5834c9deb89"
     },
     "claude-code-orange-book": {
       "classification": "unchanged",
       "findings": [],
-      "head_commit": "a1cea18324f1d5bc885720246ec43d6713937713"
+      "head_commit": "47505e230fd0738645bb505c48f3a875e7febb13"
     },
     "claude-code-source-analysis-orange-book": {
       "classification": "unchanged",
       "findings": [],
-      "head_commit": "9c2c8f427cfb3f2d510e43e889b811b8f08aee91"
+      "head_commit": "ec6bfe49c6efcb09810db3e61065d495f7b10847"
     },
     "codex-orange-book": {
       "classification": "unchanged",
       "findings": [],
-      "head_commit": "44487efa500bc65c1d1afde7c7b737613aad9df0"
+      "head_commit": "6a6f2ba6cfec95103b6b62e495b4e7d16a3b387b"
     },
     "deepseek-harness-orange-book": {
       "classification": "unchanged",
       "findings": [],
-      "head_commit": "84798928cbc2e08b018052d2182e4887ba2d55d1"
+      "head_commit": "0fc04408bad204542463da0ba1e79659afbd884b"
     },
     "harness-engineering-orange-book": {
       "classification": "unchanged",
       "findings": [],
-      "head_commit": "a5c33b9159750cbf2bb9a7c3e37ae40c18aa7e71"
+      "head_commit": "c6363fe62a10cb0ab3e79a6fb36ceac662e7c253"
     },
     "hermes-agent-orange-book": {
       "classification": "unchanged",
       "findings": [],
-      "head_commit": "b6e53a8e11e00c8b14b2f72d6b4f1ce71fef6692"
+      "head_commit": "30e4d7c5e19d694b35176fbbafd36118812331b3"
     },
     "loop-engineering-orange-book": {
       "classification": "unchanged",
       "findings": [],
-      "head_commit": "829aa6084cd68680e7f389bbde9dcaebda7a43e6"
+      "head_commit": "ab53d65c9b35d75ad0e4f1dc201011151f33c8e6"
     },
     "obsidian-ai-orange-book": {
       "classification": "unchanged",
       "findings": [],
-      "head_commit": "7ed9ac29fedba90932c5c02ce3f39fde7f524879"
+      "head_commit": "4ef176a62b137a73d8c2701c9287976001e2cda9"
     },
     "openclaw-orange-book": {
       "classification": "unchanged",
       "findings": [],
-      "head_commit": "e8b8509699e5b5a7e2de5274f529965b093f86c9"
+      "head_commit": "7b177829594025935743e8c0c4625a7d847b0481"
     },
     "polymarket-orange-book": {
       "classification": "unchanged",
       "findings": [],
-      "head_commit": "cfb072ed3672fb14dc15be52b36b0ec312753996"
+      "head_commit": "4f687e407a733f4977e36b29aa53c12c9b0ee6fd"
     }
   }
 }

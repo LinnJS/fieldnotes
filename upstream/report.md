@@ -22,18 +22,18 @@ None.
 
 ## Unchanged
 
-- `loop-engineering-orange-book` (alchaincyf/loop-engineering-orange-book) at `829aa6084cd68680e7f389bbde9dcaebda7a43e6`
-- `hermes-agent-orange-book` (alchaincyf/hermes-agent-orange-book) at `b6e53a8e11e00c8b14b2f72d6b4f1ce71fef6692`
-- `codex-orange-book` (alchaincyf/codex-orange-book) at `44487efa500bc65c1d1afde7c7b737613aad9df0`
-- `claude-code-orange-book` (alchaincyf/claude-code-orange-book) at `a1cea18324f1d5bc885720246ec43d6713937713`
-- `deepseek-harness-orange-book` (alchaincyf/deepseek-harness-orange-book) at `84798928cbc2e08b018052d2182e4887ba2d55d1`
+- `loop-engineering-orange-book` (alchaincyf/loop-engineering-orange-book) at `ab53d65c9b35d75ad0e4f1dc201011151f33c8e6`
+- `hermes-agent-orange-book` (alchaincyf/hermes-agent-orange-book) at `30e4d7c5e19d694b35176fbbafd36118812331b3`
+- `codex-orange-book` (alchaincyf/codex-orange-book) at `6a6f2ba6cfec95103b6b62e495b4e7d16a3b387b`
+- `claude-code-orange-book` (alchaincyf/claude-code-orange-book) at `47505e230fd0738645bb505c48f3a875e7febb13`
+- `deepseek-harness-orange-book` (alchaincyf/deepseek-harness-orange-book) at `0fc04408bad204542463da0ba1e79659afbd884b`
 - `3d-vibe-coding-handbook` (alchaincyf/3d-vibe-coding-handbook) at `272a90ef84a078464dc277624267cb9b2dfe6449`
-- `harness-engineering-orange-book` (alchaincyf/harness-engineering-orange-book) at `a5c33b9159750cbf2bb9a7c3e37ae40c18aa7e71`
-- `obsidian-ai-orange-book` (alchaincyf/obsidian-ai-orange-book) at `7ed9ac29fedba90932c5c02ce3f39fde7f524879`
-- `polymarket-orange-book` (alchaincyf/polymarket-orange-book) at `cfb072ed3672fb14dc15be52b36b0ec312753996`
-- `agent-skills-orange-book` (alchaincyf/agent-skills-orange-book) at `0469422e4a69ccf87b54d074b6f49c63cf96c388`
-- `openclaw-orange-book` (alchaincyf/openclaw-orange-book) at `e8b8509699e5b5a7e2de5274f529965b093f86c9`
-- `claude-code-source-analysis-orange-book` (alchaincyf/claude-code-source-analysis-orange-book) at `9c2c8f427cfb3f2d510e43e889b811b8f08aee91`
+- `harness-engineering-orange-book` (alchaincyf/harness-engineering-orange-book) at `c6363fe62a10cb0ab3e79a6fb36ceac662e7c253`
+- `obsidian-ai-orange-book` (alchaincyf/obsidian-ai-orange-book) at `4ef176a62b137a73d8c2701c9287976001e2cda9`
+- `polymarket-orange-book` (alchaincyf/polymarket-orange-book) at `4f687e407a733f4977e36b29aa53c12c9b0ee6fd`
+- `agent-skills-orange-book` (alchaincyf/agent-skills-orange-book) at `a6c14558d0720c2a5a226098cc95b5834c9deb89`
+- `openclaw-orange-book` (alchaincyf/openclaw-orange-book) at `7b177829594025935743e8c0c4625a7d847b0481`
+- `claude-code-source-analysis-orange-book` (alchaincyf/claude-code-source-analysis-orange-book) at `ec6bfe49c6efcb09810db3e61065d495f7b10847`
 
 ## Not checked
 
